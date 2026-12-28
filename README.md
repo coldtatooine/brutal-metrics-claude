@@ -41,3 +41,7 @@ transcripts. It keeps offsets and totals in `~/.cache/brutal-metrics-claude/stat
 python3 tests/test_collect.py
 claude plugin test .
 ```
+
+## License
+
+[MIT](LICENSE)
