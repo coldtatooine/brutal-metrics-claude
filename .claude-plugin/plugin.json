@@ -1,6 +1,7 @@
 {
   "name": "brutal-metrics",
   "version": "0.1.0",
+  "license": "MIT",
   "description": "Sidebar with every live Claude Code agent and subagent: estimated cost, tokens, cache and context.",
   "types": "./types/index.d.ts"
 }
